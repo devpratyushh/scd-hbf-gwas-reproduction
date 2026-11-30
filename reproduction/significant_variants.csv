@@ -1,0 +1,119 @@
+Analysis,Chr,GRCh38 position,Marker_ID,Nearest gene,P-value
+"Unconditional, unadjusted for transfusion",2,60496951,rs1896295,BCL11A,2.4919999999999999E-26
+"Unconditional, unadjusted for transfusion",2,60496952,rs1896296,BCL11A,5.9850000000000003E-26
+"Unconditional, unadjusted for transfusion",2,60490908,rs1427407,BCL11A,1.1589999999999999E-25
+"Unconditional, unadjusted for transfusion",2,60495961,rs11434093,BCL11A,8.2749999999999995E-25
+"Unconditional, unadjusted for transfusion",2,60492835,rs766432,BCL11A,1.4579999999999999E-24
+"Unconditional, unadjusted for transfusion",2,60493816,rs4671393,BCL11A,1.4660000000000001E-24
+"Unconditional, unadjusted for transfusion",2,60491939,rs1896294,BCL11A,8.5020000000000002E-22
+"Unconditional, unadjusted for transfusion",2,60493454,rs10195871,BCL11A,1.016E-21
+"Unconditional, unadjusted for transfusion",2,60493111,rs11886868,BCL11A,1.1339999999999999E-21
+"Unconditional, unadjusted for transfusion",2,60493622,rs10172646,BCL11A,1.6809999999999999E-21
+"Unconditional, unadjusted for transfusion",2,60494176,rs7584113,BCL11A,4.03E-21
+"Unconditional, unadjusted for transfusion",2,60494212,rs7557939,BCL11A,4.03E-21
+"Unconditional, unadjusted for transfusion",2,60493183,rs34211119,BCL11A,6.1079999999999999E-21
+"Unconditional, unadjusted for transfusion",2,60498316,rs7606173,BCL11A,3.0770000000000002E-20
+"Unconditional, unadjusted for transfusion",2,60483892,rs45484694,BCL11A,8.5740000000000001E-17
+"Unconditional, unadjusted for transfusion",2,60483603,rs11692396,BCL11A,1.503E-15
+"Unconditional, unadjusted for transfusion",2,60494905,rs6706648,BCL11A,7.8170000000000006E-15
+"Unconditional, unadjusted for transfusion",2,60495973,rs45606437,BCL11A,1.0199999999999999E-11
+"Unconditional, unadjusted for transfusion",2,60500494,rs6709302,BCL11A,1.593E-11
+"Unconditional, unadjusted for transfusion",2,60483436,rs13019832,BCL11A,6.9549999999999995E-11
+"Unconditional, unadjusted for transfusion",2,60492783,rs766431,BCL11A,9.5659999999999996E-11
+"Unconditional, unadjusted for transfusion",2,60481462,rs6732518,BCL11A,1.3680000000000001E-10
+"Unconditional, unadjusted for transfusion",6,135086355,rs116460276,HBS1L;MYB,3.0610000000000001E-10
+"Unconditional, unadjusted for transfusion",6,135097526,rs61028892,HBS1L;MYB,3.9630000000000002E-10
+"Unconditional, unadjusted for transfusion",6,135106021,rs9389268,HBS1L;MYB,5.3070000000000004E-10
+"Unconditional, unadjusted for transfusion",6,135106679,rs9402686,HBS1L;MYB,5.3070000000000004E-10
+"Unconditional, unadjusted for transfusion",2,60495106,rs6738440,BCL11A,7.2599999999999997E-10
+"Unconditional, unadjusted for transfusion",6,135078218,rs148826327,HBS1L;MYB,5.0970000000000001E-9
+"Unconditional, unadjusted for transfusion",6,135110502,rs9494142,HBS1L;MYB,3.7830000000000002E-8
+"Unconditional, adjusted for transfusion",2,60490908,rs1427407,BCL11A,2.099E-25
+"Unconditional, adjusted for transfusion",2,60496951,rs1896295,BCL11A,3.4799999999999998E-25
+"Unconditional, adjusted for transfusion",2,60496952,rs1896296,BCL11A,8.4990000000000007E-25
+"Unconditional, adjusted for transfusion",2,60492835,rs766432,BCL11A,9.0200000000000002E-24
+"Unconditional, adjusted for transfusion",2,60495961,rs11434093,BCL11A,9.0530000000000003E-24
+"Unconditional, adjusted for transfusion",2,60493816,rs4671393,BCL11A,1.219E-23
+"Unconditional, adjusted for transfusion",2,60491939,rs1896294,BCL11A,2.3850000000000001E-21
+"Unconditional, adjusted for transfusion",2,60493454,rs10195871,BCL11A,3.2019999999999999E-21
+"Unconditional, adjusted for transfusion",2,60493111,rs11886868,BCL11A,3.2249999999999999E-21
+"Unconditional, adjusted for transfusion",2,60493622,rs10172646,BCL11A,5.7100000000000003E-21
+"Unconditional, adjusted for transfusion",2,60494176,rs7584113,BCL11A,1.4549999999999999E-20
+"Unconditional, adjusted for transfusion",2,60494212,rs7557939,BCL11A,1.4549999999999999E-20
+"Unconditional, adjusted for transfusion",2,60493183,rs34211119,BCL11A,2.0010000000000001E-20
+"Unconditional, adjusted for transfusion",2,60498316,rs7606173,BCL11A,9.0850000000000002E-19
+"Unconditional, adjusted for transfusion",2,60483892,rs45484694,BCL11A,1.2320000000000001E-16
+"Unconditional, adjusted for transfusion",2,60483603,rs11692396,BCL11A,2.9759999999999998E-15
+"Unconditional, adjusted for transfusion",2,60494905,rs6706648,BCL11A,8.8900000000000005E-14
+"Unconditional, adjusted for transfusion",2,60495973,rs45606437,BCL11A,6.4199999999999995E-11
+"Unconditional, adjusted for transfusion",2,60500494,rs6709302,BCL11A,1.0729999999999999E-10
+"Unconditional, adjusted for transfusion",6,135106021,rs9389268,HBS1L;MYB,1.195E-10
+"Unconditional, adjusted for transfusion",6,135106679,rs9402686,HBS1L;MYB,1.195E-10
+"Unconditional, adjusted for transfusion",2,60492783,rs766431,BCL11A,1.3649999999999999E-10
+"Unconditional, adjusted for transfusion",2,60481462,rs6732518,BCL11A,2.1629999999999999E-10
+"Unconditional, adjusted for transfusion",2,60483436,rs13019832,BCL11A,7.4189999999999999E-10
+"Unconditional, adjusted for transfusion",6,135086355,rs116460276,HBS1L;MYB,8.6279999999999996E-10
+"Unconditional, adjusted for transfusion",6,135097526,rs61028892,HBS1L;MYB,1.229E-9
+"Unconditional, adjusted for transfusion",2,60495106,rs6738440,BCL11A,2.0690000000000002E-9
+"Unconditional, adjusted for transfusion",6,135110502,rs9494142,HBS1L;MYB,2.1459999999999998E-9
+"Unconditional, adjusted for transfusion",6,135078218,rs148826327,HBS1L;MYB,1.5390000000000001E-8
+"Unconditional, adjusted for transfusion",6,135105435,rs4895441,HBS1L;MYB,3.8210000000000003E-8
+Conditional on seven selected variants,11,5176805,rs79261994,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5176816,rs76219042,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5176909,rs77632769,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177005,rs75753947,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177139,rs76821141,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177274,rs74683445,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177429,rs141224577,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177448,rs74234647,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177590,rs75037664,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177627,rs77221694,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177646,rs78513128,OR52Z1,6.7220000000000002E-10
+Conditional on seven selected variants,11,5177811,rs76561070,OR52Z1,9.7640000000000006E-10
+Conditional on seven selected variants,11,5184681,rs75696754,OR52Z1;OR51V1,6.5389999999999999E-9
+Conditional on seven selected variants,11,5309629,rs11826430,OR51B4;OR51B2,1.9490000000000001E-8
+Conditional on seven selected variants,11,5313914,rs11036757,OR51B4;OR51B2,2.023E-8
+Conditional on seven selected variants,11,5317453,rs11036780,OR51B4;OR51B2,2.023E-8
+Conditional on seven selected variants,11,5078160,rs4531463,OR52E1;OR52A5,2.646E-8
+Conditional on seven selected variants,11,5081091,rs78801161,OR52E1;OR52A5,2.646E-8
+Conditional on seven selected variants,11,5168457,rs60603509,OR52A1;OR52Z1,2.655E-8
+Conditional on seven selected variants,11,5321981,rs11036801,OR51B4;OR51B2,2.716E-8
+Conditional on seven selected variants,11,5148890,rs76988775,OR52A5;OR52A1,3.543E-8
+Conditional on seven selected variants,11,5309432,rs11036735,OR51B4;OR51B2,3.7900000000000002E-8
+Conditional on seven selected variants,11,5306527,rs11036710,OR51B4;OR51B2,3.8150000000000001E-8
+Conditional on seven selected variants,11,5183806,rs189408390,OR52Z1;OR51V1,4.025E-8
+Conditional on seven selected variants,11,5052137,rs72873904,OR52J3;OR52E2,4.311E-8
+Conditional on seven selected variants,11,5176538,rs201061900,OR52A1;OR52Z1,4.3270000000000003E-8
+Conditional on seven selected variants,11,5320801,rs10605881,OR51B4;OR51B2,4.3439999999999997E-8
+Conditional on seven selected variants,11,5331576,rs11036870,OR51B2;OR51B5,4.3539999999999998E-8
+Conditional on seven selected variants,11,5077838,rs190987500,OR52E1;OR52A5,4.4209999999999997E-8
+Conditional on seven selected variants,11,5080299,rs187058992,OR52E1;OR52A5,4.4209999999999997E-8
+Conditional on seven selected variants,11,5154612,rs77554982,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5155685,rs76164323,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5157180,rs189023578,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5157507,rs76955641,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5158043,rs79026699,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5158943,rs79194614,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5163588,rs189088717,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5166797,rs183055323,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5167579,rs78948522,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5169138,rs116780407,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5170067,rs77742575,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5171209,rs189324289,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5174256,rs75351666,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5176178,rs75852802,OR52A1;OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5149642,rs77113109,OR52A5;OR52A1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5177251,rs76535870,OR52Z1,4.5510000000000002E-8
+Conditional on seven selected variants,11,5180935,rs190486235,OR52Z1;OR51V1,4.5510000000000002E-8
+Conditional on seven selected variants,11,4905071,rs73405071,OR51T1;OR51A7,4.5790000000000002E-8
+Conditional on seven selected variants,11,5104510,rs115241537,OR52E1;OR52A5,4.6380000000000002E-8
+Conditional on seven selected variants,11,5106210,rs75911778,OR52E1;OR52A5,4.6380000000000002E-8
+Conditional on seven selected variants,11,5107688,rs76291640,OR52E1;OR52A5,4.6380000000000002E-8
+Conditional on seven selected variants,11,5118311,rs139365802,OR52E1;OR52A5,4.6380000000000002E-8
+Conditional on seven selected variants,11,5132724,rs146092354,OR52A5,4.7939999999999998E-8
+Conditional on seven selected variants,11,5134658,rs140979851,OR52A5;OR52A1,4.7939999999999998E-8
+Conditional on seven selected variants,11,5130727,rs79448983,OR52A5,4.7939999999999998E-8
+Conditional on seven selected variants,11,5140787,rs115819538,OR52A5;OR52A1,4.9320000000000001E-8
+Conditional on seven selected variants,11,5142003,rs75600634,OR52A5;OR52A1,4.9320000000000001E-8
+Conditional on seven selected variants,11,5142195,rs77293763,OR52A5;OR52A1,4.9320000000000001E-8
+Conditional on seven selected variants,11,5129735,rs74795499,OR52E1;OR52A5,4.9320000000000001E-8

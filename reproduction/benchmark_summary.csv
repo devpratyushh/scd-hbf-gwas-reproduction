@@ -1,0 +1,4 @@
+Analysis,P-value column,Valid p-values,Rows passing threshold,Minimum p,Variant IDs tied for minimum
+"Unconditional, unadjusted for transfusion",P*,4000,29,2.492e-26,rs1896295
+"Unconditional, adjusted for transfusion",P†,3301,30,2.099e-25,rs1427407
+Conditional on seven selected variants,P,4000,59,6.722e-10,"rs79261994, rs76219042, rs77632769, rs75753947, rs76821141, rs74683445, rs141224577, rs74234647, rs75037664, rs77221694, rs78513128"

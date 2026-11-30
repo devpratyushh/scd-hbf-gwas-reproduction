@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Rampersaud et al. 2021 · Supplementary GWAS checks</title>
+<style>
+body {font: 16px/1.55 system-ui,sans-serif; color:#172b3d; margin:3rem auto;
+max-width:1050px; padding:0 1rem}
+table {border-collapse:collapse; width:100%} td,th {padding:.6rem; text-align:left;
+border-bottom:1px solid #c7d4df; vertical-align:top} img {max-width:100%}
+</style>
+<h1>Reproducing the published HbF GWAS summary checks</h1>
+<p>Rampersaud et al. (2021) · Supplemental Tables 2, 3 and 5</p>
+<h2>Genome-wide significance</h2>
+<p>Each GWAS workbook lists its top 4,000 variants. The cutoff is p &lt; 5 × 10<sup>−8</sup>.
+Counts refer to variant rows. The adjusted column contains 699 entries without valid p-values.</p>
+<table><thead><tr><th>Analysis</th><th>P-value column</th><th>Valid p-values</th><th>Rows passing threshold</th><th>Minimum p</th><th>Variant IDs tied for minimum</th></tr></thead><tbody><tr><td>Unconditional, unadjusted for transfusion</td><td>P*</td><td>4000</td><td>29</td><td>2.492e-26</td><td>rs1896295</td></tr><tr><td>Unconditional, adjusted for transfusion</td><td>P†</td><td>3301</td><td>30</td><td>2.099e-25</td><td>rs1427407</td></tr><tr><td>Conditional on seven selected variants</td><td>P</td><td>4000</td><td>59</td><td>6.722e-10</td><td>rs79261994, rs76219042, rs77632769, rs75753947, rs76821141, rs74683445, rs141224577, rs74234647, rs75037664, rs77221694, rs78513128</td></tr></tbody></table>
+<p>The Supplemental Table 3 worksheet heading says “unconditional.” The supplemental methods
+describe conditioning on seven variants. The analysis labels follow the methods.</p>
+<h2>Association plots from the supplied variants</h2>
+<p>Each dot represents one reported variant with a valid p-value. The dashed line marks
+the genome-wide threshold. The plots cover only variants published in the spreadsheets.</p>
+<img src="hbf_associations.png" alt="Three association plots with the genome-wide threshold">
+<h2>Candidate pain variants</h2>
+<p>Supplemental Table 5 contains 122 unique SNP IDs across 63
+distinct nonempty gene labels.</p>
+<h2>Scope of reproduction</h2>
+<p>Python rebuilt the supplementary tables, counted and ranked reported associations,
+and plotted their reported p-values. An independent GWAS or rerun of the longitudinal pain
+models requires linked participant-level genotypes, phenotypes and covariates.</p>
+<p><a href="benchmark_summary.csv">Benchmark summary</a> ·
+<a href="significant_variants.csv">All rows passing the cutoff</a> ·
+<a href="candidate_pain_variants.csv">Candidate variants</a> · <a href="analyze.py">Python analysis</a></p>
+</html>
